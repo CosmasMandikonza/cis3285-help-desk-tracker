@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help Desk Ticket Tracker</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><h1>Help Desk Ticket Tracker</h1><p>Create and track sample technology support requests. Do not enter real student or employee information.</p></header>
+    <section>
+      <h2>New ticket</h2>
+      <form id="ticket-form">
+        <label for="title">Title</label><input id="title" maxlength="100" required placeholder="Example: Projector not displaying">
+        <label for="description">Description</label><textarea id="description" maxlength="500" rows="3" required></textarea>
+        <label for="priority">Priority</label><select id="priority"><option>Normal</option><option>Low</option><option>High</option></select>
+        <button type="submit">Create ticket</button>
+      </form>
+    </section>
+    <section>
+      <div class="heading"><h2>Tickets</h2><label for="filter">Filter by status</label><select id="filter"><option value="All">All</option><option>Open</option><option>In Progress</option><option>Resolved</option></select></div>
+      <p id="message" role="status" aria-live="polite"></p><div id="tickets"></div>
+    </section>
+  </main><script src="app.js" defer></script>
+</body></html>
